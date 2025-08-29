@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: aqua;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 1000px;
+}
+.container {
+   background-color: white;
+   padding: 30px;
+   border-radius: 15px;
+   box-shadow: 2px 2px 5px black; /* Perbaiki box-shadow */
+   max-width: 400px;
+   width: 100%;
+   text-align: center;
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 20px ;
+    border-radius: 10px;
+    border: none;
+}
+#submitBtn{
+    color: white;
+    background-color: green;
+    margin-right: 10px;
+    box-shadow: 2px 2px 5px black;
+}
+#tebakanInput{
+    width: 80%;
+    padding: 5px;
+    border-radius: 10px;
+    border-color: blue;
+}
+#restartBtn{
+    background-color: rgb(86, 214, 86);
+    box-shadow: 2px 2px 5px black;
+    color: white
+    ;
+}
+.highscore{
+    margin-top: 30px;
+    padding: 15px;
+    background-color: wheat;
+    border-radius: 10px;
+}

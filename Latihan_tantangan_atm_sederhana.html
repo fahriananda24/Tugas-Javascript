@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="atm-container">
+        <h2 style="background-color: blue; border-radius: 12px;color: white;box-shadow: 0 0 15px rgba(0,0,0,0.5);">Selamat datang di bank toyib</h2>
+
+        <label>silahkan pilih menu</label>
+        <select id="menu">
+            <option value="cek">Cek Saldo</option>
+            <option value="tarik">Tarik Tunai</option>
+            <option value="setor">Setor Tunai</option>
+        </select>
+
+        <label>Jumlah (Rp):</label>
+        <input type="number" id="jumlah" placeholder="Isi jika tarik/setor">
+
+        <button onclick="prosesATM()">SUBMIT</button>
+
+        <h3 id="hasil"></h3>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
